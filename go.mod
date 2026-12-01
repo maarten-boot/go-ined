@@ -11,7 +11,7 @@ require (
 	github.com/gosnmp/gosnmp v1.47.0
 	github.com/ncruces/zenity v0.10.14
 	golang.org/x/net v0.62.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
